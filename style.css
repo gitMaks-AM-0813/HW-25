@@ -1,0 +1,43 @@
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: white;
+      margin: 0;
+    }
+
+    .container {
+      position: relative;
+      width: 200px;
+      height: 200px;
+    }
+
+    .square {
+      width: 100px;
+      height: 100px;
+      position: absolute;
+    
+    }
+
+    .red {
+      background-color: #ff6f6f;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .green {
+      background-color: #4af3a3;
+      top: 80px;
+      left: 80px;
+      z-index: 2;
+    }
+
+    .blue {
+      background-color: #7f8cff;
+      top: 40px;
+      left: 40px;
+      z-index: 3; 
+    }
+
