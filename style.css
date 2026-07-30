@@ -1,43 +1,120 @@
-body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      background: white;
-      margin: 0;
-    }
+:root {
+    --font-family: "Open Sans", sans-serif;
+}
+*{
+    box-sizing:border-box;
+}
+body{
+    margin:0;
+    background:#ececec;
+    font-family:var(--font-family);
+}
 
-    .container {
-      position: relative;
-      width: 200px;
-      height: 200px;
-    }
+.footer{
+    display:flex;
+    justify-content:center;
+    padding:40px 0;
+}
 
-    .square {
-      width: 100px;
-      height: 100px;
-      position: absolute;
-    
-    }
+.wrapper{
+    width:1304px;
+}
 
-    .red {
-      background-color: #ff6f6f;
-      top: 0;
-      left: 0;
-      z-index: 1;
-    }
+.footer-container{
+    background:#3D3D3D;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:68px;
+    position:relative;
+    z-index:1;
+}
 
-    .green {
-      background-color: #4af3a3;
-      top: 80px;
-      left: 80px;
-      z-index: 2;
-    }
+.footer-img{
+    width:131px;
+    height:34px;
+}
 
-    .blue {
-      background-color: #7f8cff;
-      top: 40px;
-      left: 40px;
-      z-index: 3; 
-    }
+.footer-list{
+    display:flex;
+    gap:37px;
+}
 
+.footer-link{
+    text-decoration:none;
+    color:#fff;
+    font-size:11px;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+}
+
+.newsletter{
+    background:#99823D;
+    padding:38px;
+    margin: -35px 68px -35px;
+    position:relative;
+    z-index:10;
+}
+
+.newsletter-form{
+    display:flex;
+    width:100%;
+}
+
+.newsletter-input{
+    flex:1;
+    height:60px;
+    border:none;
+    outline:none;
+    padding:0 18px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+}
+
+.newsletter-btn{
+    width:170px;
+    border:none;
+    background:#000;
+    color:#fff;
+
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+
+    cursor:pointer;
+}
+.dark{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    padding:120px 68px 20px;
+    margin-top:-35px;   
+    position:relative;
+    z-index:2;
+}
+
+.dark-list{
+    display:flex;
+    gap:36px;
+}
+
+.dark-link{
+    text-decoration:none;
+    color:#fff;
+
+    font-size:11px;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+}
+
+.dark-desc{
+    color:#fff;
+
+    font-size:11px;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+}
