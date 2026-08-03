@@ -14,10 +14,13 @@ body{
     display:flex;
     justify-content:center;
     padding:40px 0;
+   
 }
 
 .wrapper{
-    width:1304px;
+    width:1440px;
+    height: 441px;
+    position: relative;
 }
 
 .footer-container{
@@ -25,14 +28,17 @@ body{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:68px;
-    position:relative;
-    z-index:1;
+    padding:66px;
+    position:absolute;
+   width: 1304px;
+    margin-top: 68px;
+   margin-left: 68px;
 }
 
 .footer-img{
     width:131px;
     height:34px;
+   
 }
 
 .footer-list{
@@ -50,10 +56,13 @@ body{
 
 .newsletter{
     background:#99823D;
-    padding:38px;
-    margin: -35px 68px -35px;
-    position:relative;
+    padding:68px;
+    
+    position:absolute;
     z-index:10;
+    bottom: 67px;
+    left: 136px;
+    right: 136px;
 }
 
 .newsletter-form{
@@ -63,7 +72,7 @@ body{
 
 .newsletter-input{
     flex:1;
-    height:60px;
+    height:68px;
     border:none;
     outline:none;
     padding:0 18px;
@@ -91,10 +100,11 @@ body{
     display:flex;
     justify-content:space-between;
     align-items:flex-end;
-    padding:120px 68px 20px;
-    margin-top:-35px;   
-    position:relative;
-    z-index:2;
+    padding: 190px 136px 20px;
+    position: relative;
+    top: 210px;
+    z-index: 1;
+    width: 1440px;
 }
 
 .dark-list{
